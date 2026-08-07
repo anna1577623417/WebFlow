@@ -1,0 +1,10 @@
+.agents/
+.next/
+AGENTS.md
+coverage/
+DIRECTORY_LAYOUT.md
+docs/
+node_modules/
+playwright-report/
+pnpm-lock.yaml
+test-results/
