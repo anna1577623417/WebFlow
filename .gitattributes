@@ -1,0 +1,6 @@
+# Keep repository text deterministic across Windows, macOS, Linux, and CI.
+* text=auto eol=lf
+
+# Preserve native line endings for Windows command launchers if they are added later.
+*.bat text eol=crlf
+*.cmd text eol=crlf
