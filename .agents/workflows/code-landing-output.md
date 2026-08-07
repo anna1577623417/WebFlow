@@ -18,11 +18,11 @@ Output 根目录：
 
 `F:\Code\Note\2.个人求职网站\个人求职网站\01_项目工作区\01_活跃项目\Leon-CMS\05_开发记录\01_AI操作记录_Output`
 
-1. 识别本次实施依据的蓝图系列，例如 `2.x`。
-2. Output 使用下一个整数系列：`2.x → 3.x`。
-3. 第一份累积记录命名为 `3.1【Output】<蓝图或里程碑>代码落位与AI操作记录.md`。
-4. 同一套蓝图的后续 Landing 全部追加到这份 `3.1`，不得生成 `3.2`、`3.3` 来代表单次 Landing。
-5. 只有出现独立的第二类 Output 文档时才使用 `3.2`，例如单独的发布证据包；它必须加入 3.x 全系列导航。
+1. 识别本次实施依据的蓝图与所属内容流，但不得从蓝图编号推导 Output 编号。
+2. 使用用户指定的独立 Output 编号；若用户未指定，先扫描现有 Output 并选择下一个未占用的内容编号。
+3. 第一份累积记录命名为 `<输出编号>【Output】<蓝图或里程碑>代码落位与AI操作记录.md`。本轮 M0 固定使用 `4.0【Output】M0代码落位与AI操作记录.md`。
+4. 同一内容流的后续 Landing 全部追加到其已选定的同一份 Output；不得为单次 Landing 新建新编号。
+5. 只有出现独立的第二类内容时才使用新的 Output 编号；新的文件必须加入其自身同系列导航，并且不得复用既有编号。
 6. 创建前扫描现有 Output，禁止因为未读取旧记录而重复建档。
 
 Output frontmatter 至少包含：
@@ -31,14 +31,13 @@ Output frontmatter 至少包含：
 project: Leon-CMS
 document_type: ai-operation-output
 status: active
-generation: 3.0
-document_id: 3.1
+generation: <输出编号>
+document_id: <输出编号>
 revision: 1.0
 parent_blueprint: 2.0
 updated: YYYY-MM-DD
 series_files:
-  - "[[3.0_Output记录导航与工作流索引]]"
-  - "[[3.1【Output】M0代码落位与AI操作记录]]"
+  - "[[<输出编号>【Output】<蓝图或里程碑>代码落位与AI操作记录]]"
 ```
 
 ## 3. Obsidian 与非 Obsidian 标记
