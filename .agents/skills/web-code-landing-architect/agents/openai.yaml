@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Code Landing Architect"
+  short_description: "将网页设计基线转换为可执行、可验收的分批代码落位蓝图"
+  default_prompt: "Use $web-code-landing-architect to turn approved web design documents and current repository facts into phased, testable Code Landing blueprints."
