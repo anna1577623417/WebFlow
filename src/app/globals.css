@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  color: #1b1b1b;
+  background: #f7f7f5;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: inherit;
+  color: inherit;
+  font-family: system-ui, sans-serif;
+}
+
+.baseline {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  gap: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.baseline h1,
+.baseline p {
+  margin: 0;
+}
+
+.eyebrow {
+  color: #555;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
