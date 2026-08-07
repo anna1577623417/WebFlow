@@ -2,6 +2,7 @@
 .next/
 AGENTS.md
 coverage/
+blob-report/
 DIRECTORY_LAYOUT.md
 docs/
 node_modules/
